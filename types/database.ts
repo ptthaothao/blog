@@ -141,6 +141,24 @@ export type Database = {
           },
         ];
       };
+      keep_alive: {
+        Row: {
+          count: number;
+          id: boolean;
+          last_counted_on: string | null;
+        };
+        Insert: {
+          count?: number;
+          id?: boolean;
+          last_counted_on?: string | null;
+        };
+        Update: {
+          count?: number;
+          id?: boolean;
+          last_counted_on?: string | null;
+        };
+        Relationships: [];
+      };
       post_authors: {
         Row: {
           position: number;
@@ -631,6 +649,7 @@ export type Database = {
           username: string;
         }[];
       };
+      bump_keep_alive: { Args: Record<PropertyKey, never>; Returns: number };
       category_post_counts: {
         Args: Record<PropertyKey, never>;
         Returns: {
