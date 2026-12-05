@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local code index and Claude Code worktrees (full copies of the repo).
+    ".gitnexus/**",
+    ".claude/worktrees/**",
   ]),
 ]);
 
